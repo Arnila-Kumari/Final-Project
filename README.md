@@ -2,7 +2,7 @@
 
 - **Name:** Arnila Kumari
 - **GitHub Username:** Arnila-Kumari
-- **USC ID:** [fill in]
+- **USC ID:** 5892633819
 - **Assignment:** Final Project
 
 ## Description
@@ -10,7 +10,6 @@ Classifies images of seven scene types using transfer learning. ResNet50, ResNet
 
 ## Structure
 ```
-download_data.py
 notebook/Final_Project.ipynb
 data/train/<class>/...
 data/test/<class>/...
@@ -20,6 +19,5 @@ requirements.txt
 ## Setup
 ```
 pip install -r requirements.txt
-python download_data.py "<dataset link or path to downloaded zip>"
 ```
 Open `notebook/Final_Project.ipynb` from inside `notebook/` and run all cells.
